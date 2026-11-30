@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="CImage_S/CImage_S.vcxproj" Id="f72ce3da-d27e-4d55-938b-5d8363d58183" />
+</Solution>
